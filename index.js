@@ -30,9 +30,47 @@ function welcome(name = "Guest"){
 
 welcome("Omer");
 
+// Convert this function into an arrow function:
+// function multiply(a, b) {
+//    return a * b; }
+
 const multiply = (a, b) => {
     return a*b;
 }
 
 console.log(multiply(2,2));
+
+// Even or Odd Checker
+
+function evenOrOdd(num){
+    if(num % 2 === 0){
+        return "True";
+    }
+    else{
+        return "False";
+    }
+}
+
+console.log(evenOrOdd(2));
+
+// Maximum of Three Numbers
+
+function findMax(a,b,c){
+     return Math.max(a,b,c)
+}
+
+console.log(findMax(1,2,3));
+
+
+// Array Sum
+function sumArray(...arr)
+{
+    let sum = 0;
+    for(let a of arr)
+    {
+        sum += a;
+    }
+    return sum;
+}
+console.log(sumArray(1,2,3,4,5));
 
