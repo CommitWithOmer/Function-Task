@@ -74,3 +74,18 @@ function sumArray(...arr)
 }
 console.log(sumArray(1,2,3,4,5));
 
+
+
+function calculate(a, b, callback)
+{
+    console.log("Calculate is called");
+    return callback(a, b);
+}
+
+function add(a ,b)
+{
+    return a+b;
+}
+
+const result = calculate(1,2,add);
+console.log(result);
